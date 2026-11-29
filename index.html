@@ -4,6 +4,641 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Test website</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- normalize styles -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- css styles -->
+    <link rel="stylesheet" href="./css/main.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <div class="header-frame">
+          <a class="header-logo" href="./index.html">
+            <svg class="header-logo-svg">
+              <use
+                class="header-logo-use"
+                href="./images/icons.svg#HeaderLogo"
+                width="160"
+                height="33"
+              ></use>
+            </svg>
+          </a>
+
+          <nav class="header-nav">
+            <ul class="header-list">
+              <li class="header-nav-item">
+                <a class="header-nav-link" href="#home">Home</a>
+              </li>
+              <li class="header-nav-item">
+                <a class="header-nav-link" href="#episodes">Episodes</a>
+              </li>
+              <li class="header-nav-item">
+                <a class="header-nav-link" href="#about">About</a>
+              </li>
+              <li class="header-nav-item">
+                <a class="header-nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="level">
+        <div class="level-frame">
+          <p class="level-text">
+            Take your podcast to the next
+            <span class="level-span-text">level</span>
+          </p>
+          <div class="level-socials">
+            <a class="footer-music-link" href="https://www.spotify.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Spotify"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://music.apple.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Applemusic"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://soundcloud.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Soundcloud"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://podcasts.apple.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#ApplePodcasts"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://overcast.fm/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Overcast"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="episodes">
+        <div class="episodes-frame">
+          <div class="episodes-titlebtn">
+            <h1 class="episodes-title">Latest episodes</h1>
+            <button class="episodes-btn">View all episodes</button>
+          </div>
+          <div class="episodes-miniframe">
+            <p class="episodes-uptext">Gear</p>
+            <p class="episodes-numbertext">Episode 3</p>
+            <h1 class="episodes-titlecard">
+              Should you get outboard audio gear?
+            </h1>
+            <p class="episodes-text">
+              Is hardware really worth it when it comes to podcasting? The
+              answer is...it depends. Here’s our reasons on why you might want
+              to consider picking something up.
+            </p>
+            <button class="episodes-btncard">View Episode Details</button>
+          </div>
+          <div class="episodes-miniframe">
+            <p class="episodes-uptext">Tips & Tricks</p>
+            <p class="episodes-numbertext">Episode 2</p>
+            <h1 class="episodes-titlecard">
+              Mic tricks to take you to the next level
+            </h1>
+            <p class="episodes-text">
+              Stop rolling with those default settings on your mic. These small
+              tweaks will take you from sounding good to great.
+            </p>
+            <button class="episodes-btncard">View Episode Details</button>
+          </div>
+          <div class="episodes-miniframe">
+            <p class="episodes-uptext">Gear</p>
+            <p class="episodes-numbertext">Episode 1</p>
+            <h1 class="episodes-titlecard">The best microphone under $200</h1>
+            <p class="episodes-text">
+              With so many microphones on the market, how are you supposed to
+              know what’s the best? Take a look at our top picks.
+            </p>
+            <button class="episodes-btncard">View Episode Details</button>
+          </div>
+        </div>
+      </section>
+      <section class="subscribe">
+        <div class="subscribe-upframe">
+          <svg class="subscribe-svgarrow">
+            <use
+              class="subscribe-usearrow"
+              href="./images/icons.svg#arrow"
+              width="38"
+              height="71"
+            ></use>
+          </svg>
+          <p class="subscribe-uptext">Meet your host</p>
+          <h1 class="subscribe-name">Jacob Paulaner</h1>
+          <p class="subscribe-firsttext">
+            Jacob has a background in audio engineering, and has been podcasting
+            since the early days.
+          </p>
+          <p class="subscribe-secondtext">
+            He’s here to help you level up your game by sharing everything he’s
+            learned along the way.
+          </p>
+        </div>
+        <div class="subscribe-bottomframe">
+          <p class="subscribe-bottomtext">Email Newsletter</p>
+          <h1 class="subscribe-bottomtitle">Subscribe for updates</h1>
+          <svg>
+            <use
+              class="subscribe-userain"
+              href="./images/icons.svg#rain"
+              width="147"
+              height="91"
+            ></use>
+          </svg>
+          <form class="subscribe-form">
+            <input
+              type="text"
+              name="name"
+              placeholder="Name"
+              class="subscribe-input"
+              required
+            />
+
+            <input
+              type="email"
+              name="email"
+              placeholder="Email"
+              class="subscribe-input"
+              required
+            />
+
+            <button type="submit" class="subscribe-btn">Submit</button>
+          </form>
+        </div>
+      </section>
+      <section class="recomend">
+        <div class="recomend-frame">
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">I can’t recommend this podcast enough</p>
+            <p class="recomend-name">Betty Lacey</p>
+          </div>
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">Jacob is the best in the business</p>
+            <p class="recomend-name">Adam Driver</p>
+          </div>
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">A wealth of audio knowledge</p>
+            <p class="recomend-name">Marcus Brown</p>
+          </div>
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">Every episode is a gem!</p>
+            <p class="recomend-name">Jessica Knowl</p>
+          </div>
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">Whoa whoa, let me take some notes!</p>
+            <p class="recomend-name">Scott Adams</p>
+          </div>
+          <div class="recomend-card">
+            <div class="recomend-framestars">
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+              <svg class="footer-star-svg">
+                <use
+                  class="footer-star-use"
+                  href="./images/icons.svg#Star"
+                  width="18"
+                  height="17"
+                ></use>
+              </svg>
+            </div>
+            <p class="recomend-text">
+              I’ve upped my game considerably since I started listening
+            </p>
+            <p class="recomend-name">Steven Blast</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-frame">
+          <div class="footer-frame-logo">
+            <a class="footer-logo" href="./index.html">
+              <svg class="footer-logo-svg">
+                <use
+                  class="footer-logo-use"
+                  href="./images/icons.svg#HeaderLogo"
+                  width="160"
+                  height="33"
+                ></use>
+              </svg>
+            </a>
+            <div class="footer-socials">
+              <a class="footer-socials-link" href="https://instagram.com">
+                <svg class="footer-socials-svg">
+                  <use
+                    class="footer-socials-use"
+                    href="./images/icons.svg#Instagram"
+                    width="24"
+                    height="24"
+                  ></use>
+                </svg>
+              </a>
+              <a class="footer-socials-link" href="https://twitter.com">
+                <svg class="footer-socials-svg">
+                  <use
+                    class="footer-socials-use"
+                    href="./images/icons.svg#Twitter"
+                    width="24"
+                    height="24"
+                  ></use>
+                </svg>
+              </a>
+              <a class="footer-socials-link" href="https://facebook.com">
+                <svg class="footer-socials-svg">
+                  <use
+                    class="footer-socials-use"
+                    href="./images/icons.svg#Facebook"
+                    width="24"
+                    height="24"
+                  ></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <nav class="footer-nav">
+            <ul class="footer-nav-list">
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#home">Home</a>
+              </li>
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#about">About</a>
+              </li>
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#episodes">Episodes</a>
+              </li>
+              <li class="footer-nav-item">
+                <a class="footer-nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="footer-menu">
+            <ul class="footer-menu-list">
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#StyleGuide">Style Guide</a>
+              </li>
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#instructions"
+                  >Instructions</a
+                >
+              </li>
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#changelog">Changelog</a>
+              </li>
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#credit">Credit</a>
+              </li>
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#poweredbywebflow"
+                  >Powered by webflow</a
+                >
+              </li>
+              <li class="footer-menu-item">
+                <a class="footer-menu-link" href="#licenses">Licenses</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-music-socials">
+            <a class="footer-music-link" href="https://www.spotify.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Spotify"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://music.apple.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Applemusic"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://soundcloud.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Soundcloud"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://podcasts.apple.com/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#ApplePodcasts"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+            <a class="footer-music-link" href="https://overcast.fm/">
+              <svg class="footer-music-svg">
+                <use
+                  class="footer-music-use"
+                  href="./images/icons.svg#Overcast"
+                  width="32"
+                  height="32"
+                ></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
