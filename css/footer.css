@@ -1,22 +1,63 @@
 .footer {
+  font-family: "DM Sans", sans-serif;
+  color: #ffffff;
 }
 .footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 70px;
+  box-sizing: border-box;
+  margin-top: 100px;
+  margin-bottom: 100px;
 }
 .footer-frame {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr auto;
+  align-items: start;
+  column-gap: 60px;
+  row-gap: 40px;
 }
 .footer-frame-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
 }
 .footer-logo {
+  display: inline-flex;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
 }
 .footer-logo-svg {
+  display: block;
+  width: 160px;
+  height: 33px;
 }
 .footer-logo-use {
 }
 .footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 .footer-socials-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+.footer-socials-link:hover {
+  opacity: 0.75;
+  transform: translateY(-1px);
 }
 .footer-socials-svg {
+  display: block;
+  width: 24px;
+  height: 24px;
 }
 .footer-socials-use {
 }
@@ -37,10 +78,51 @@
 .footer-menu-link {
 }
 .footer-music-socials {
+  display: flex;
+  align-items: center;
+  gap: 17px;
 }
 .footer-music-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+.footer-music-link:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
 }
 .footer-music-svg {
+  display: block;
+  width: 32px;
+  height: 32px;
 }
 .footer-music-use {
+}
+
+.footer-nav-list,
+.footer-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-nav-link,
+.footer-menu-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 17px;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+.footer-nav-link:hover,
+.footer-menu-link:hover {
+  color: #118da8;
+}
+
+.footer-music-four {
 }

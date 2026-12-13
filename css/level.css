@@ -1,20 +1,124 @@
 .level {
 }
 .level-frame {
+  display: flex;
+  flex-direction: row;
+  /* justify-content: space-between; */
+  align-items: center;
+  gap: 20px;
 }
 .level-left-frame {
+  position: relative;
+  flex-shrink: 0;
+  max-width: 650px;
+  /* margin-left: 70px; */
+  margin: 0 auto;
 }
 .level-left-img {
+  border-radius: 12px;
 }
 .level-text {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 70px;
+  line-height: 1.25;
+  letter-spacing: 0.05em;
+  color: #fff;
 }
-.level-span-text {
+.level-span-level {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  color: #fff;
 }
+
+.level-socials-text {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #fff;
+  align-self: flex-start;
+}
+
 .level-socials {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 17px;
+  max-width: 100%;
+  margin-top: 74px;
 }
 .level-music-link {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.level-music-link:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
 }
 .level-music-svg {
+  display: block;
+  width: 32px;
+  height: 32px;
 }
 .level-music-use {
+}
+
+.level-right-frame {
+  max-width: 530px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+  margin-left: 60px;
+}
+
+.level-socials-frame {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.level-next-poloskasvg {
+  position: absolute;
+  left: 0;
+  bottom: -55px;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.level-next-poloskause {
+}
+
+.level-next-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.level-span-next {
+  position: relative;
+  z-index: 1;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 75px;
+  line-height: 1.17333;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.level-rainimg-svg {
+  width: 68px;
+  height: 74px;
+}
+
+.level-rainimg-use {
+  width: 68px;
+  height: 74px;
 }

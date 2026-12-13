@@ -1,16 +1,106 @@
 .subscribe {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  border-radius: 32px;
+  padding: 60px;
+  max-width: 1300px;
+  min-height: 387px;
+  margin-left: 70px;
+  margin-right: 70px;
+  width: 100%;
 }
 .subscribe-userain {
 }
+
+.subscribe-svgrain {
+  position: absolute;
+  left: -18px;
+  bottom: -24px;
+  width: 147px;
+  height: 91px;
+  pointer-events: none;
+  color: #118da8;
+}
 .subscribe-left-frame {
+  position: relative;
+  z-index: 1;
+  max-width: 430px;
 }
 .subscribe-left-text {
+  margin: 0 0 4px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #118da8;
 }
 .subscribe-left-title {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  color: #fff;
 }
 .subscribe-form {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  max-width: 522px;
 }
 .subscribe-input {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #191919;
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 20px 19px;
+  font-family: inherit;
+  font-size: 24px;
+  line-height: 1.2;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.subscribe-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.subscribe-input:focus {
+  border-color: #118da8;
 }
 .subscribe-btn {
+  margin-top: 4px;
+  padding: 14px 20px;
+  background-color: #118da8;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.subscribe-btn:hover {
+  background-color: #0e768d;
+}
+
+.subscribe-btn:active {
+  transform: scale(0.98);
 }

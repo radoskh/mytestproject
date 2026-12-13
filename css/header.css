@@ -1,20 +1,50 @@
 .header {
+  padding: 0;
 }
 .header-container {
 }
 .header-frame {
+  margin: 0 auto;
+  padding: 46px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 .header-logo {
+  display: flex;
+  width: 160px;
+  height: 33px;
+  margin-left: 60px;
 }
 .header-logo-svg {
 }
 .header-logo-use {
+  color: #fff;
 }
 .header-nav {
 }
 .header-list {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  margin-right: 70px;
 }
 .header-nav-item {
 }
+
 .header-nav-link {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.58824;
+  color: #fff;
+  transition: color 0.2s ease;
+}
+
+.header-nav-link:hover {
+  color: #118da8;
+}
+
+.home-active {
+  color: #118da8;
 }

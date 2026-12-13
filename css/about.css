@@ -1,22 +1,66 @@
 .about {
+  background-color: #191919;
+  color: #ffffff;
+  padding: 100px 20px;
 }
-.about-upframe {
+.about-frame {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+.about-left-frame {
+  max-width: 590px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 .about-svgarrow {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background-color: #118da8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
 }
+
 .about-usearrow {
 }
 .about-uptext {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #118da8;
 }
 .about-name {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 65px;
+  line-height: 1.21846;
+  letter-spacing: 0.04em;
+  color: #fff;
 }
 .about-firsttext {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
 }
 .about-secondtext {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
 }
-.about-bottomframe {
+.about-right-frame {
 }
-.about-bottomtext {
-}
-.about-bottomtitle {
+.products-pic {
+  border-radius: 12px;
 }

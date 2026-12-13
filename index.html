@@ -40,7 +40,7 @@
           <nav class="header-nav">
             <ul class="header-list">
               <li class="header-nav-item">
-                <a class="header-nav-link" href="#home">Home</a>
+                <a class="header-nav-link home-active" href="#home">Home</a>
               </li>
               <li class="header-nav-item">
                 <a class="header-nav-link" href="#episodes">Episodes</a>
@@ -60,6 +60,14 @@
       <section class="level">
         <div class="level-frame">
           <div class="level-left-frame">
+            <svg class="level-rainimg-svg">
+              <use
+                class="level-rainimg-use"
+                href="./images/icons.svg#Rainlevel"
+                width="68"
+                height="74"
+              ></use>
+            </svg>
             <img
               class="level-left-img"
               srcset="
@@ -73,61 +81,77 @@
               loading="lazy"
             />
           </div>
-          <p class="level-text">
-            Take your podcast to the next
-            <span class="level-span-text">level</span>
-          </p>
-          <div class="level-socials">
-            <a class="level-music-link" href="https://www.spotify.com/">
-              <svg class="level-music-svg">
-                <use
-                  class="level-music-use"
-                  href="./images/icons.svg#Spotify"
-                  width="32"
-                  height="32"
-                ></use>
-              </svg>
-            </a>
-            <a class="level-music-link" href="https://music.apple.com/">
-              <svg class="level-music-svg">
-                <use
-                  class="level-music-use"
-                  href="./images/icons.svg#Applemusic"
-                  width="32"
-                  height="32"
-                ></use>
-              </svg>
-            </a>
-            <a class="level-music-link" href="https://soundcloud.com/">
-              <svg class="level-music-svg">
-                <use
-                  class="level-music-use"
-                  href="./images/icons.svg#Soundcloud"
-                  width="32"
-                  height="32"
-                ></use>
-              </svg>
-            </a>
-            <a class="level-music-link" href="https://podcasts.apple.com/">
-              <svg class="level-music-svg">
-                <use
-                  class="level-music-use"
-                  href="./images/icons.svg#ApplePodcasts"
-                  width="32"
-                  height="32"
-                ></use>
-              </svg>
-            </a>
-            <a class="level-music-link" href="https://overcast.fm/">
-              <svg class="level-music-svg">
-                <use
-                  class="level-music-use"
-                  href="./images/icons.svg#Overcast"
-                  width="32"
-                  height="32"
-                ></use>
-              </svg>
-            </a>
+          <div class="level-right-frame">
+            <p class="level-text">
+              Take your podcast to the
+              <span class="level-next-wrap">
+                <span class="level-span-next">next</span>
+                <svg class="level-next-poloskasvg">
+                  <use
+                    class="level-next-poloskause"
+                    href="./images/icons.svg#Poloska"
+                    width="160"
+                    height="104"
+                  ></use>
+                </svg>
+              </span>
+              <span class="level-span-level">level</span>
+            </p>
+            <div class="level-socials">
+              <p class="level-socials-text">Listen on</p>
+              <div class="level-socials-frame">
+                <a class="level-music-link" href="https://www.spotify.com/">
+                  <svg class="level-music-svg">
+                    <use
+                      class="level-music-use level-spotify-color"
+                      href="./images/icons.svg#One"
+                      width="32"
+                      height="32"
+                    ></use>
+                  </svg>
+                </a>
+                <a class="level-music-link" href="https://music.apple.com/">
+                  <svg class="level-music-svg">
+                    <use
+                      class="level-music-use level-apple-color"
+                      href="./images/icons.svg#Two"
+                      width="32"
+                      height="32"
+                    ></use>
+                  </svg>
+                </a>
+                <a class="level-music-link" href="https://soundcloud.com/">
+                  <svg class="level-music-svg">
+                    <use
+                      class="level-music-use level-sound-color"
+                      href="./images/icons.svg#Three"
+                      width="32"
+                      height="32"
+                    ></use>
+                  </svg>
+                </a>
+                <a class="level-music-link" href="https://podcasts.apple.com/">
+                  <svg class="level-music-svg level-podcasts-color">
+                    <use
+                      class="level-music-use"
+                      href="./images/icons.svg#Four"
+                      width="32"
+                      height="32"
+                    ></use>
+                  </svg>
+                </a>
+                <a class="level-music-link" href="https://overcast.fm/">
+                  <svg class="level-music-svg">
+                    <use
+                      class="level-music-use level-overcast-color"
+                      href="./images/icons.svg#Five"
+                      width="32"
+                      height="32"
+                    ></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -150,17 +174,19 @@
               height="465"
               loading="lazy"
             />
-            <p class="episodes-uptext">Gear</p>
-            <p class="episodes-numbertext">Episode 3</p>
-            <h1 class="episodes-titlecard">
-              Should you get outboard audio gear?
-            </h1>
-            <p class="episodes-text">
-              Is hardware really worth it when it comes to podcasting? The
-              answer is...it depends. Here’s our reasons on why you might want
-              to consider picking something up.
-            </p>
-            <button class="episodes-btncard">View Episode Details</button>
+            <div class="episodes-content">
+              <p class="episodes-uptext">Gear</p>
+              <p class="episodes-numbertext">Episode 3</p>
+              <h1 class="episodes-titlecard">
+                Should you get outboard audio gear?
+              </h1>
+              <p class="episodes-text">
+                Is hardware really worth it when it comes to podcasting? The
+                answer is...it depends. Here’s our reasons on why you might want
+                to consider picking something up.
+              </p>
+              <button class="episodes-btncard">View Episode Details</button>
+            </div>
           </div>
           <div class="episodes-miniframe">
             <img
@@ -175,16 +201,18 @@
               height="465"
               loading="lazy"
             />
-            <p class="episodes-uptext">Tips & Tricks</p>
-            <p class="episodes-numbertext">Episode 2</p>
-            <h1 class="episodes-titlecard">
-              Mic tricks to take you to the next level
-            </h1>
-            <p class="episodes-text">
-              Stop rolling with those default settings on your mic. These small
-              tweaks will take you from sounding good to great.
-            </p>
-            <button class="episodes-btncard">View Episode Details</button>
+            <div class="episodes-content">
+              <p class="episodes-uptext">Tips & Tricks</p>
+              <p class="episodes-numbertext">Episode 2</p>
+              <h1 class="episodes-titlecard">
+                Mic tricks to take you to the next level
+              </h1>
+              <p class="episodes-text">
+                Stop rolling with those default settings on your mic. These
+                small tweaks will take you from sounding good to great.
+              </p>
+              <button class="episodes-btncard">View Episode Details</button>
+            </div>
           </div>
           <div class="episodes-miniframe">
             <img
@@ -199,14 +227,16 @@
               height="465"
               loading="lazy"
             />
-            <p class="episodes-uptext">Gear</p>
-            <p class="episodes-numbertext">Episode 1</p>
-            <h1 class="episodes-titlecard">The best microphone under $200</h1>
-            <p class="episodes-text">
-              With so many microphones on the market, how are you supposed to
-              know what’s the best? Take a look at our top picks.
-            </p>
-            <button class="episodes-btncard">View Episode Details</button>
+            <div class="episodes-content">
+              <p class="episodes-uptext">Gear</p>
+              <p class="episodes-numbertext">Episode 1</p>
+              <h1 class="episodes-titlecard">The best microphone under $200</h1>
+              <p class="episodes-text">
+                With so many microphones on the market, how are you supposed to
+                know what’s the best? Take a look at our top picks.
+              </p>
+              <button class="episodes-btncard">View Episode Details</button>
+            </div>
           </div>
         </div>
       </section>
@@ -246,7 +276,7 @@
         </div>
       </section>
       <section class="subscribe">
-        <svg>
+        <svg class="subscribe-svgrain">
           <use
             class="subscribe-userain"
             href="./images/icons.svg#rain"
@@ -282,41 +312,41 @@
         <div class="recomend-frame">
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -328,41 +358,41 @@
           </div>
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -374,41 +404,41 @@
           </div>
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -420,41 +450,41 @@
           </div>
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -466,41 +496,41 @@
           </div>
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -512,41 +542,41 @@
           </div>
           <div class="recomend-card">
             <div class="recomend-framestars">
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
                 ></use>
               </svg>
-              <svg class="footer-star-svg">
+              <svg class="recomend-star-svg">
                 <use
-                  class="footer-star-use"
+                  class="recomend-star-use"
                   href="./images/icons.svg#Star"
                   width="18"
                   height="17"
@@ -655,7 +685,7 @@
               <svg class="footer-music-svg">
                 <use
                   class="footer-music-use"
-                  href="./images/icons.svg#Spotify"
+                  href="./images/icons.svg#One"
                   width="32"
                   height="32"
                 ></use>
@@ -665,7 +695,7 @@
               <svg class="footer-music-svg">
                 <use
                   class="footer-music-use"
-                  href="./images/icons.svg#Applemusic"
+                  href="./images/icons.svg#Two"
                   width="32"
                   height="32"
                 ></use>
@@ -675,17 +705,17 @@
               <svg class="footer-music-svg">
                 <use
                   class="footer-music-use"
-                  href="./images/icons.svg#Soundcloud"
+                  href="./images/icons.svg#Three"
                   width="32"
                   height="32"
                 ></use>
               </svg>
             </a>
             <a class="footer-music-link" href="https://podcasts.apple.com/">
-              <svg class="footer-music-svg">
+              <svg class="footer-music-svg footer-music-four">
                 <use
                   class="footer-music-use"
-                  href="./images/icons.svg#ApplePodcasts"
+                  href="./images/icons.svg#Four"
                   width="32"
                   height="32"
                 ></use>
@@ -695,7 +725,7 @@
               <svg class="footer-music-svg">
                 <use
                   class="footer-music-use"
-                  href="./images/icons.svg#Overcast"
+                  href="./images/icons.svg#Five"
                   width="32"
                   height="32"
                 ></use>
